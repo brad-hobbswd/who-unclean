@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const mount=document.getElementById("shared-book-footer");if(!mount)return;fetch("footer.html",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Footer could not be loaded");return r.text()}).then(html=>{mount.outerHTML=html}).catch(err=>console.error(err));});
