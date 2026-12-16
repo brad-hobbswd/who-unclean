@@ -184,3 +184,35 @@ footer a{color:var(--gold-light)}
 .chapter-arrow{color:var(--gold);font:18px var(--ui-font);transition:transform .22s ease}
 .chapter-card:hover .chapter-arrow{transform:translate(3px,-3px);color:var(--gold-bright)}
 @media(max-width:650px){.contents-page{margin:28px auto}.contents-group{margin-bottom:38px}.contents-feature,.chapter-grid{grid-template-columns:1fr}.contents-feature a{min-height:105px;padding:19px 20px}.chapter-card{min-height:105px;padding:16px;grid-template-columns:46px minmax(0,1fr) 16px;gap:12px}.chapter-number{width:44px;height:44px;font-size:14px}.chapter-copy strong{font-size:15px}}
+
+
+/* Slightly enlarge the homepage banner while preserving its full artwork */
+.hero-banner{
+  height:clamp(340px,40vw,500px);
+  padding:14px 24px;
+}
+.hero-banner img{
+  width:min(100%,1320px);
+  max-height:480px;
+  height:100%;
+  object-fit:contain;
+}
+@media(min-width:761px){
+  .hero-banner img{
+    max-width:1320px;
+    max-height:480px;
+  }
+}
+@media(max-width:760px){
+  .hero-banner{
+    height:auto;
+    min-height:250px;
+    padding:12px 15px;
+  }
+  .hero-banner img{
+    width:100%;
+    height:auto;
+    max-height:380px;
+    object-fit:contain;
+  }
+}
